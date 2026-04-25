@@ -1,0 +1,4 @@
+description = "Create comprehensive GitHub issues with TDD plans"
+prompt = """
+Execute the metaswarm create-issue workflow. {{args}}
+"""

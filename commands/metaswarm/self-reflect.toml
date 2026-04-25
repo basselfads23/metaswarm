@@ -1,0 +1,4 @@
+description = "Extract learnings after a PR merge"
+prompt = """
+Execute the metaswarm self-reflect workflow. {{args}}
+"""

@@ -1,0 +1,4 @@
+description = "Refine an idea before implementation"
+prompt = """
+Execute the metaswarm brainstorm workflow. {{args}}
+"""

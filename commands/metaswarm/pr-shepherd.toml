@@ -1,0 +1,4 @@
+description = "Monitor a PR through to merge"
+prompt = """
+Execute the metaswarm pr-shepherd workflow. {{args}}
+"""

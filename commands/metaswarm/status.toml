@@ -1,0 +1,4 @@
+description = "Diagnostic status report — shows metaswarm installation state"
+prompt = """
+Execute the metaswarm status workflow. {{args}}
+"""

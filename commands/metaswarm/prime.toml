@@ -1,0 +1,4 @@
+description = "Load relevant knowledge from the BEADS knowledge base before starting work"
+prompt = """
+Execute the metaswarm prime workflow. {{args}}
+"""

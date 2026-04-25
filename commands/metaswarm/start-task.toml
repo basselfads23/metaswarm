@@ -1,0 +1,4 @@
+description = "Begin tracked work on a task with complexity assessment and workflow selection"
+prompt = """
+Execute the metaswarm start-task workflow. {{args}}
+"""

@@ -1,0 +1,4 @@
+description = "Trigger design review gate (5 reviewers)"
+prompt = """
+Execute the metaswarm review-design workflow. {{args}}
+"""

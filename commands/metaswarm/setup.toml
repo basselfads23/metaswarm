@@ -1,0 +1,4 @@
+description = "Interactive project setup — detects your project, configures metaswarm"
+prompt = """
+Execute the metaswarm setup workflow. {{args}}
+"""

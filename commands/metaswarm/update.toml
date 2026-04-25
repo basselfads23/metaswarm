@@ -1,0 +1,4 @@
+description = "Update metaswarm to the latest version while preserving customizations"
+prompt = """
+Execute the metaswarm update workflow. {{args}}
+"""
